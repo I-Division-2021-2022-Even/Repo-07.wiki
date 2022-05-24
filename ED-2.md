@@ -1,3 +1,5 @@
+# 2.1 Establishing function
+
 |Teams| Functions from user perspective| Functions from designer perspective|
 |-----|--------------------------------|------------------------------------|
 |1|Insert the wire| Provision to accept the wire|
@@ -19,10 +21,21 @@
 
 
 
+# Function tree
+![WhatsApp Image 2022-05-24 at 9 59 28 AM](https://user-images.githubusercontent.com/105293949/169949199-35f45008-1183-4278-953c-8539ef26b105.jpeg)
 
 
 
-#  Morphological chart 
+
+
+
+
+
+
+
+
+
+#  Establishing Means - Morphological Chart
 
 
 
