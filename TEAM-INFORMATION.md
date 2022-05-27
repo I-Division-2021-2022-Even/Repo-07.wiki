@@ -1,4 +1,4 @@
-|sl.no| Name| roll no| USN|
+|Sl.No| Name| Roll No| USN|
 |----|----|----|----|
 | 1 | Varuni Desai | 904 | 01FE21BCS081 |
 | 2 | Varsha S H | 907 | 01FE21BCS084 |
