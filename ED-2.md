@@ -45,30 +45,9 @@
 |   Serial no. | Subfunctions     |Means 1|Means 2|Means 3|Means 4|
 |--------------|------------------|-------|-------|-------|-------|
 |     1        |Store wire        |Rectangular|Circle|Triangle|Square|
-|     2        |Sense the wire    |IR|Ultrasonic (https://user-images.githubusercontent.com/105196999/170562323-f38a2e6d-59f7-40f4-a352-666e9bd7b3fd.jpg)||Proximeter|Position sensor|
-|              |                  |   |![ultrasonic](https://user-images.githubusercontent.com/105196999/170562323-f38a2e6d-59f7-40f4-a352-666e9bd7b3fd.jpg)|![Proximeter](https://user-images.githubusercontent.com/105196999/170561578-7c0ac747-ec11-41c4-861a-05a079eee0e6.jpg)|![position__sensor](https://user-images.githubusercontent.com/105196999/170563454-7fb907eb-187e-4200-94b4-6d835e83e69b.png)|
-
-
-
-   
-
-
-| 3 |Basement          |Wood                                                                             | Steel        |Rubber            |Plastic|
-|     4        |Insertion the wire| Robotic                                                                         | Manual           |
-|              |                  |![robot arm](https://user-images.githubusercontent.com/105196999/170563197-d4f8d03c-3cb9-4b46-881a-33d884d73b08.jpg)|
-|![hamd](https://user-images.githubusercontent.com/105196999/170565100-f58cf6a0-7775-48ec-bf4c-6cc7b6cd3c76.jpg)|
-
-
-
-
-
-|     5        |Display|![139aff75-6b3f-432a-973c-fa07967275a2](https://user-images.githubusercontent.com/105474423/170658263-d4295275-418b-43f6-a2a6-59aa1d46e26c.jpg)|
- |Picture|
-|     6        |Rotating machine  |Synchronous motor 
-![a4b838aa-5227-4adf-a99b-a3e2d255e125](https://user-images.githubusercontent.com/105474423/170659635-62b22f90-88ee-4769-bceb-e5cf848dade0.jpg)
-
-|  Induction motor| DC motor|  Stepper motor
-![Stepper Motors](https://user-images.githubusercontent.com/105309483/170647212-21953e74-fb87-4b1c-b31c-873153b15fe8.jpeg)
-|
-|     7        |Shape of the wire | ![Spiral Shaped Wire](https://user-images.githubusercontent.com/105309483/170645793-1fcc430e-86e8-4e5a-a0d9-7eb42c1df2a5.jpg)| ![Circle Shaped Wire](https://user-images.githubusercontent.com/105309483/170646698-3e99748c-06bb-47b6-a14f-d188af7fae37.jpg)|
-![Triangle Shaped](https://user-images.githubusercontent.com/105309483/170647056-114bf61c-269f-4d6c-98f9-9607867646c6.jpg)
+|     2        |Sense the wire    | ![ultrasonic](https://user-images.githubusercontent.com/105293949/170667056-c7772456-9b8e-4608-ab65-818a3e160a02.jpg)| ![position sensor](https://user-images.githubusercontent.com/105293949/170667101-ca3d3ff1-62d1-420d-bf95-99cf59af6cf3.jpg) |![IR sensor](https://user-images.githubusercontent.com/105293949/170667148-00f761af-a407-417f-b42f-0754c71b6fa9.jpg)| ![proxiemity](https://user-images.githubusercontent.com/105293949/170667207-5a174b88-a1f2-4483-a238-9ce3df340e2a.jpg)|
+|     3        | Basement         |     Wood | Steel | Rubber |Plastic|
+|     4        |Insertion the wire| Robotic| Manual |              |                  |![robotic(https:/images.githubusercontent.com/105196999/170563197-d4f8d03c-3cb9-4b46-881a-33d884d73b08.jpg)||![hamd](https://user-images.githubusercontent.com/105196999/170565100-f58cf6a0-7775-48ec-bf4c-6cc7b6cd3c76.jpg)|
+|     5        |    Display           |![139aff75-6b3f-432a-973c-fa07967275a2](https://user-images.githubusercontent.com/105474423/170658263-d4295275-418b-43f6-a2a6-59aa1d46e26c.jpg)| picture |       |
+|     6        |Rotating machine  |![synchronus motor](https://user-images.githubusercontent.com/105293949/170663616-c2c476ff-3266-42a0-ab02-4c0d7a48d4c8.jpg)| ![induction motor](https://user-images.githubusercontent.com/105293949/170663779-135d01fd-5798-4eb8-8693-10069fa9da98.jpg) | ![DC motor](https://user-images.githubusercontent.com/105293949/170663820-1204fd36-8ebd-4ab5-8896-c07e95dc6c3e.jpg)| ![stepper motor](https://user-images.githubusercontent.com/105293949/170663863-93034ef5-7cab-4d7e-9a3f-e0537957e53f.jpeg)|
+|     7        |Shape of the wire | ![Spiral Shaped Wire](https://user-images.githubusercontent.com/105309483/170645793-1fcc430e-86e8-4e5a-a0d9-7eb42c1df2a5.jpg)| ![Circle Shaped Wire](https://user-images.githubusercontent.com/105309483/170646698-3e99748c-06bb-47b6-a14f-d188af7fae37.jpg)|![Triangle Shaped](https://user-images.githubusercontent.com/105309483/170647056-114bf61c-269f-4d6c-98f9-9607867646c6.jpg)|
