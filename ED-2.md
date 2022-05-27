@@ -3,17 +3,13 @@
 |Teams | Functions |
 |-----|--------------------------------|
 |1| Insert the wire |
-|2| Provision to accept the wire|
-|3| Store the wire|
-|4| Hold the wire|
-|5| Movement of the wire| 
-|6| Straighten the wire|
-|7| Sense the movement of the wire|
-|8| Provide space for the movement of the wire|
-|9| Start bending the wire|
-|10| Provision to accept different lengths of wire|
-|11| Measure the bend angle|
-|12| Cut the wire|
+|2| Store the wire|
+|3| Hold the wire|
+|4| Straighten the wire|
+|5| Sense the movement of the wire|
+|6| Start bending the wire|
+|7| Measure the length of the wire.|
+|8| Cut the wire.|
 
 
 
