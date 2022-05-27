@@ -45,7 +45,7 @@
 |   Serial no. | Subfunctions     |Means 1|Means 2|Means 3|Means 4|
 |--------------|------------------|-------|-------|-------|-------|
 |     1        |Store wire        |Rectangular|Circle|Triangle|Square|
-|     2        |Sense the wire    |IR|Ultrasonic [ultrasonic](https://user-images.githubusercontent.com/105196999/170562323-f38a2e6d-59f7-40f4-a352-666e9bd7b3fd.jpg)||Proximeter|Position sensor|
+|     2        |Sense the wire    |IR|Ultrasonic (https://user-images.githubusercontent.com/105196999/170562323-f38a2e6d-59f7-40f4-a352-666e9bd7b3fd.jpg)||Proximeter|Position sensor|
 |              |                  |   |![ultrasonic](https://user-images.githubusercontent.com/105196999/170562323-f38a2e6d-59f7-40f4-a352-666e9bd7b3fd.jpg)|![Proximeter](https://user-images.githubusercontent.com/105196999/170561578-7c0ac747-ec11-41c4-861a-05a079eee0e6.jpg)|![position__sensor](https://user-images.githubusercontent.com/105196999/170563454-7fb907eb-187e-4200-94b4-6d835e83e69b.png)|
 
 
