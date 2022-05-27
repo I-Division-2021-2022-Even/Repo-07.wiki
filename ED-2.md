@@ -62,7 +62,9 @@
 
 
 |     5        |Display           |LCD  |Voice |Picture|
-|     6        |Rotating machine  |Synchronous motor|  Induction motor| DC motor|  Stepper motor|
+|     6        |Rotating machine  |Synchronous motor|  Induction motor| DC motor|  Stepper motor
+![Stepper Motors](https://user-images.githubusercontent.com/105309483/170647212-21953e74-fb87-4b1c-b31c-873153b15fe8.jpeg)
+|
 |     7        |Shape of the wire | 
 ![Spiral Shaped Wire](https://user-images.githubusercontent.com/105309483/170645793-1fcc430e-86e8-4e5a-a0d9-7eb42c1df2a5.jpg)
  Spiral shape| Circle 
