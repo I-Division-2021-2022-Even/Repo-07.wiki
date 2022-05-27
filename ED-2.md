@@ -64,4 +64,6 @@
 
 |     5        |Display           |LCD  |Voice |Picture|
 |     6        |Rotating machine  |Synchronous motor|  Induction motor| DC motor|  Stepper motor|
-|     7        |Shape of the wire | (https://cdn.mysagestore.com/74db5e032e6fecb07f3130f646bb2751/contents/VNT2255_BZEARR/VNT2255_BZEARR.jpg) Spiral shape| Circle| Triangle | Rectangle|
+|     7        |Shape of the wire | 
+![Spiral Shaped Wire](https://user-images.githubusercontent.com/105309483/170645793-1fcc430e-86e8-4e5a-a0d9-7eb42c1df2a5.jpg)
+ Spiral shape| Circle| Triangle | Rectangle|
