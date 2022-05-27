@@ -62,7 +62,7 @@
 
 
 
-|     5        |Display           |LCD  |
+|     5        |Display           |LCD  |voice
 ![139aff75-6b3f-432a-973c-fa07967275a2](https://user-images.githubusercontent.com/105474423/170658263-d4295275-418b-43f6-a2a6-59aa1d46e26c.jpg)
  |Picture|
 |     6        |Rotating machine  |Synchronous motor|  Induction motor| DC motor|  Stepper motor
