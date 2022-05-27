@@ -67,4 +67,6 @@
 ![Spiral Shaped Wire](https://user-images.githubusercontent.com/105309483/170645793-1fcc430e-86e8-4e5a-a0d9-7eb42c1df2a5.jpg)
  Spiral shape| Circle 
 ![Circle Shaprd Wire](https://user-images.githubusercontent.com/105309483/170646698-3e99748c-06bb-47b6-a14f-d188af7fae37.jpg)
-| Triangle | Rectangle|
+| Triangle 
+![Triangle Shaped](https://user-images.githubusercontent.com/105309483/170647056-114bf61c-269f-4d6c-98f9-9607867646c6.jpg)
+| Rectangle|
