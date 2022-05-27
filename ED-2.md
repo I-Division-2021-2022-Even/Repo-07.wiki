@@ -43,7 +43,7 @@
 
 
 |   Serial no. | Subfunctions     |Means 1|Means 2|Means 3|Means 4|
-|--------------|------------------|-----------|--------|-----|----|
+|--------------|------------------|-------|-------|-------|-------|
 |     1        |Store wire        |Rectangular|Circle|Triangle|Square|
 |     2        |Sense the wire    |IR|Ultrasonic|Proximeter|Position sensor|
 |              |                  |   |![ultrasonic](https://user-images.githubusercontent.com/105196999/170562323-f38a2e6d-59f7-40f4-a352-666e9bd7b3fd.jpg)|![Proximeter](https://user-images.githubusercontent.com/105196999/170561578-7c0ac747-ec11-41c4-861a-05a079eee0e6.jpg)|![position__sensor](https://user-images.githubusercontent.com/105196999/170563454-7fb907eb-187e-4200-94b4-6d835e83e69b.png)|
@@ -53,8 +53,7 @@
    
 
 
-|     3        |Basement          |Wood                                                                             | Steel            |Rubber   
-|Plastic|
+|     3        |Basement          |Wood                                                                             | Steel        |Rubber            |Plastic|
 |     4        |Insertion the wire| Robotic                                                                         | Manual           |
 |              |                  |![robot arm](https://user-images.githubusercontent.com/105196999/170563197-d4f8d03c-3cb9-4b46-881a-33d884d73b08.jpg)|
 |![hamd](https://user-images.githubusercontent.com/105196999/170565100-f58cf6a0-7775-48ec-bf4c-6cc7b6cd3c76.jpg)|
