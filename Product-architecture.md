@@ -31,7 +31,7 @@
 ## DESIGN 3:-
 | Design No | Objectives | Score alloted | Justification for the score |
 |---------|----------|-------------|---------------------------|
-|2| Semi-Automatic | 5 |It operated partly automatically and partly by hand |
+|3| Semi-Automatic | 5 |It operated partly automatically and partly by hand |
 || User friendly | 6 | It is not easy to use |
 || Portability|4| It is not easy to carried or moved |
 || Shape of the wire | 8 | It can give different shape of wire which can decided by user manually |
