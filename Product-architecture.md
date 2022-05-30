@@ -38,6 +38,13 @@
 || Cost | 7 | Cost is more than the budget |
 
 
-
+## DESIGN 4
+| Design No | Objectives | Score alloted | Justification for the score |
+|---------|----------|-------------|---------------------------|
+|4| Semi-Automatic | 5 |Some part of the work is done manually |
+|| User friendly | 6 |As there is some human effort required here it is not user friendly  |
+|| Portability|4| It cannot be carried easily |
+|| Shape of the wire | 8 | It gives spiral shape but the loops are too wide|
+|| Cost | 7 | Cost is feasible |
 
 
