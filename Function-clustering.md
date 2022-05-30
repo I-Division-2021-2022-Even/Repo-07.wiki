@@ -12,6 +12,13 @@
 # Interaction details  
 |Insertion unit| Bending unit  |The cutting unit |
 |--------------|---------------|-----------------|
-|Material interaction| Data interaction    |Spatial interaction                 |
+|Material interaction| Data interaction    |Spatial interaction    |
 |Data interaction    | Data interaction       | Spatial interaction|
 |Spatial interaction |--       |--               |
+
+
+|Bending unit| The cutting unit| Interface unit| 
+|Material interaction| Spatial interaction       |Spatial interaction |
+|Data interaction    | Spatial interaction       | Spatial interaction|
+|Spatial interaction |--       |--               |
+
