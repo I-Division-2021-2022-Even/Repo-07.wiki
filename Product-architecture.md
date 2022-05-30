@@ -1,4 +1,4 @@
-# ASSIGN WEIGHT TO THE OBJECTIVES
+# Assign the scores for the objectives
 |Objectives |Weights|
 |-----------|-------|
 |Semi-automatic|5|
