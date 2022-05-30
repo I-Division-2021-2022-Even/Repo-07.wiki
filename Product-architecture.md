@@ -16,6 +16,12 @@
 |Portability|  4|Datum|--|--|-|-|
 |Shape of the wire|8|Datum|++|--|+|++|
 |Cost|7|Datum|0|--|-|-|
-|Score(+)|||2|2|2|4|
-|Score(-)|||3|8|3|2|
-|Total|||-1|-6|-1|2|
+
+#Justification for the scores given
+|Design No|Objectives|Score alloted|Justification for the score|
+|---------|----------|-------------|---------------------------|
+|1|Semi-Automatic|5|As the number of iterations is decided by the user so it is semi-automatic|
+||User friendly|6|It has to be used at places where power supply is available|
+||Portability|4|It is not easy to carry|
+||Shape of the wire|8|Only a slight deviation from the spiral can be noticed|
+||Cost|7|Standard equipments are required|
