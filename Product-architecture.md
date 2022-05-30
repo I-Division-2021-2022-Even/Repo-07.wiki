@@ -1,9 +1,14 @@
 # ASSIGN WEIGHT TO THE OBJECTIVES
 |Objectives |Weights|
 |-----------|-------|
-|semi-automatic|5|
+|Semi-automatic|5|
 |User friendly|6|
-|probability|4|
+|Probability|4|
 |Shape of the wire|8|
 |Cost|7|
 
+
+# Pugh Chart for the designs
+|Design objectives| Weights| Design 1|Design 2|Design 3|Design 4|Design 5|
+|-----------------|--------|---------|--------|--------|--------|--------|
+|semi-Automatic   |5       |Datum    |0       |++      |+       |       
