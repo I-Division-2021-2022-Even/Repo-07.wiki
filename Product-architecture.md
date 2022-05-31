@@ -27,6 +27,14 @@
 ||Shape of the wire|8|Only a slight deviation from the spiral can be noticed|
 ||Cost|7|Standard equipments are required|
 
+## DESIGN 2:-
+|Design No|Objectives|Score alloted|Justification for the score|
+|---------|----------|-------------|---------------------------|
+|2|Semi-Automatic|5|We manually cut the wire and the other mechanism is semi automatic|
+||User friendly|6|It is quiet easy to use|
+||Portability|4|It is easy to carry|
+||Shape of the wire|8|Only a slight deviation from the spiral can be noticed|
+||Cost|7|Standard equipments are required|
 
 ## DESIGN 3:-
 | Design No | Objectives | Score alloted | Justification for the score |
