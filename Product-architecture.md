@@ -48,3 +48,13 @@
 || Cost | 7 | Cost is feasible |
 
 
+## DESIGN 5
+  | Semi atomatic | 5 | It is semi-automatic since the user needs to insert the wire
+-- | -- | -- | --
+  | Ease of Use | 6 | It is easy to use as the user only needs to enter the no of literations of  wire
+5 | Portability | 4 | As it is big and weighted machine not easy to carry
+  | Shape of the wire | 8 | It bends wire exactly as we need
+  | Cost | 7 | Comparitively the cost is quite high as the parts are costly
+
+
+
